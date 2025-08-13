@@ -1,0 +1,253 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GLIMO — Premium Chauffeur & Limousine Service in the GTA</title>
+  <meta name="description" content="GLIMO provides premium chauffeur and limousine services across the Greater Toronto Area: airport transfers, downtown events, corporate travel, weddings, parties & more.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .backdrop-glow { background: radial-gradient(60% 60% at 50% 20%, rgba(99,102,241,0.18) 0%, rgba(99,102,241,0.06) 40%, rgba(0,0,0,0) 70%); }
+    .glass { background: linear-gradient(180deg, rgba(255,255,255,0.08), rgba(255,255,255,0.04)); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.12); }
+    .chip { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); }
+  </style>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LimousineService",
+      "name": "GLIMO",
+      "areaServed": ["Toronto","Downtown Toronto","Mississauga","Milton","Oakville","Burlington","Brampton","Vaughan","North York","Etobicoke","Scarborough","Markham","Richmond Hill"],
+      "telephone": ["+1-647-224-3823","+1-647-619-5466"],
+      "openingHours": "Mo-Su 00:00-23:59",
+      "url": "",
+      "description": "Premium chauffeur & limousine service: airport transfers, corporate travel, weddings, parties, downtown events."
+    }
+  </script>
+</head>
+<body class="bg-zinc-950 text-zinc-100 antialiased">
+  <!-- Header / Nav (no contact buttons here by request) -->
+  <header class="relative overflow-hidden">
+    <div class="absolute inset-0 backdrop-glow pointer-events-none"></div>
+    <nav class="mx-auto max-w-7xl px-6 py-5 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="h-10 w-10 rounded-2xl bg-indigo-600 flex items-center justify-center font-extrabold">G</div>
+        <div class="text-xl font-bold tracking-tight">GLIMO</div>
+        <span class="ml-3 hidden md:inline-flex text-sm text-zinc-400">Premium Chauffeur & Limousine Service</span>
+      </div>
+      <div class="hidden md:flex items-center gap-4">
+        <a href="#fleet" class="text-sm text-zinc-300 hover:text-white">Fleet</a>
+        <a href="#services" class="text-sm text-zinc-300 hover:text-white">Services</a>
+        <a href="#area" class="text-sm text-zinc-300 hover:text-white">Service Area</a>
+        <a href="#corporate" class="text-sm text-zinc-300 hover:text-white">Corporate</a>
+        <a href="#contact" class="text-sm text-zinc-300 hover:text-white">Contact & Booking</a>
+      </div>
+    </nav>
+
+    <!-- Hero with Suburban & Escalade visuals -->
+    <section class="mx-auto max-w-7xl px-6 pt-10 pb-24">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight tracking-tight">
+            GTA’s <span class="text-indigo-400">premium</span> chauffeur & limo service
+          </h1>
+          <p class="mt-5 text-lg text-zinc-300 max-w-xl">
+            Airport rides, downtown events, corporate roadshows, weddings, and parties — arrive in total comfort with GLIMO. Serving Toronto, Mississauga, Milton, Oakville, Burlington, and beyond.
+          </p>
+          <p class="mt-4 text-sm text-zinc-400">Professional chauffeurs • Immaculate vehicles • 24/7 availability</p>
+        </div>
+        <div class="relative">
+          <div class="absolute -inset-6 rounded-3xl blur-3xl opacity-30" style="background: radial-gradient(60% 60% at 50% 50%, rgba(99,102,241,0.35), rgba(99,102,241,0));"></div>
+          <div class="relative grid grid-cols-2 gap-4">
+            <div class="glass rounded-2xl p-2">
+              <img src="https://images.unsplash.com/photo-1620825937374-fc8b0b228a08?q=80&w=1400&auto=format&fit=crop" alt="Chevy Suburban" class="rounded-xl w-full object-cover aspect-video">
+            </div>
+            <div class="glass rounded-2xl p-2">
+              <img src="https://images.unsplash.com/photo-1605559424843-9e4b41ebf9b0?q=80&w=1400&auto=format&fit=crop" alt="Cadillac Escalade" class="rounded-xl w-full object-cover aspect-video">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <!-- Fleet (no reserve buttons) -->
+    <section id="fleet" class="mx-auto max-w-7xl px-6 py-16">
+      <h2 class="text-2xl sm:text-3xl font-bold">Our Fleet</h2>
+      <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="rounded-2xl glass p-3 flex flex-col gap-3">
+          <img src="https://images.unsplash.com/photo-1620825937374-fc8b0b228a08?q=80&w=1200&auto=format&fit=crop" alt="Chevy Suburban 2025" class="rounded-xl aspect-video object-cover">
+          <div>
+            <div class="font-semibold">Chevy Suburban 2025</div>
+            <div class="text-sm text-zinc-300">Spacious and discreet. Seating up to 7.</div>
+          </div>
+        </div>
+        <div class="rounded-2xl glass p-3 flex flex-col gap-3">
+          <img src="https://images.unsplash.com/photo-1605559424843-9e4b41ebf9b0?q=80&w=1200&auto=format&fit=crop" alt="Cadillac Escalade" class="rounded-xl aspect-video object-cover">
+          <div>
+            <div class="font-semibold">Cadillac Escalade</div>
+            <div class="text-sm text-zinc-300">Executive presence with premium amenities.</div>
+          </div>
+        </div>
+        <div class="rounded-2xl glass p-3 flex flex-col gap-3">
+          <img src="https://images.unsplash.com/photo-1550355291-bbee04a92027?q=80&w=1200&auto=format&fit=crop" alt="Rolls‑Royce" class="rounded-xl aspect-video object-cover">
+          <div>
+            <div class="font-semibold">Rolls‑Royce</div>
+            <div class="text-sm text-zinc-300">Ultra‑luxury for VIP arrivals. Up to 4.</div>
+          </div>
+        </div>
+        <div class="rounded-2xl glass p-3 flex flex-col gap-3">
+          <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?q=80&w=1200&auto=format&fit=crop" alt="Stretch Limousine" class="rounded-xl aspect-video object-cover">
+          <div>
+            <div class="font-semibold">Stretch Limousine</div>
+            <div class="text-sm text-zinc-300">Celebrations with ambient lighting & bar. Up to 10.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="mx-auto max-w-7xl px-6 py-16">
+      <h2 class="text-2xl sm:text-3xl font-bold">Services</h2>
+      <div class="mt-6 grid md:grid-cols-2 gap-6 text-sm text-zinc-300">
+        <ul class="space-y-2">
+          <li>Airport transfers (YYZ, YTZ)</li>
+          <li>Corporate & VIP travel</li>
+          <li>Downtown Toronto event service</li>
+        </ul>
+        <ul class="space-y-2">
+          <li>Parties & nightlife</li>
+          <li>Weddings & proms</li>
+          <li>Roadshows & multi‑stop itineraries</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Service Area -->
+    <section id="area" class="mx-auto max-w-7xl px-6 py-16">
+      <h2 class="text-2xl sm:text-3xl font-bold">Service Area</h2>
+      <p class="mt-3 text-zinc-300">GTA and surrounding cities:</p>
+      <div class="mt-4 flex flex-wrap gap-2">
+        <span class="chip text-xs px-3 py-1 rounded-full">Toronto</span>
+        <span class="chip text-xs px-3 py-1 rounded-full">Downtown Toronto</span>
+        <span class="chip text-xs px-3 py-1 rounded-full">Mississauga</span>
+        <span class="chip text-xs px-3 py-1 rounded-full">Milton</span>
+        <span class="chip text-xs px-3 py-1 rounded-full">Oakville</span>
+        <span class="chip text-xs px-3 py-1 rounded-full">Burlington</span>
+        <span class="chip text-xs px-3 py-1 rounded-full">Brampton</span>
+        <span class="chip text-xs px-3 py-1 rounded-full">Vaughan</span>
+        <span class="chip text-xs px-3 py-1 rounded-full">North York</span>
+        <span class="chip text-xs px-3 py-1 rounded-full">Etobicoke</span>
+        <span class="chip text-xs px-3 py-1 rounded-full">Scarborough</span>
+        <span class="chip text-xs px-3 py-1 rounded-full">Markham</span>
+        <span class="chip text-xs px-3 py-1 rounded-full">Richmond Hill</span>
+      </div>
+    </section>
+
+    <!-- Corporate -->
+    <section id="corporate" class="mx-auto max-w-7xl px-6 py-16">
+      <div class="grid lg:grid-cols-2 gap-8 items-center">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-bold">Corporate & VIP</h2>
+          <p class="mt-3 text-zinc-300">Trusted by executives and large corporations for board meetings, conferences, and roadshows. Dedicated dispatch and NDAs available.</p>
+        </div>
+        <div class="glass rounded-2xl p-6">
+          <h3 class="font-semibold">Downtown Toronto Events</h3>
+          <p class="mt-2 text-sm text-zinc-300">Seamless venue access and staging for concerts, sports, galas, TIFF, and more. Coordinated drop‑off & pickup plans.</p>
+          <ul class="mt-3 space-y-1 text-sm text-zinc-300">
+            <li>Scotiabank Arena • Rogers Centre • MTCC • Exhibition Place</li>
+            <li>Hotels, concert halls, private venues</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Booking (only contact point) -->
+    <section id="contact" class="mx-auto max-w-7xl px-6 py-16">
+      <div class="glass rounded-2xl p-8">
+        <h2 class="text-2xl sm:text-3xl font-bold">Contact & Booking</h2>
+        <p class="mt-2 text-sm text-zinc-300">Call, WhatsApp, or send a request. We operate 24/7 across the GTA.</p>
+
+        <!-- Direct contact buttons (numbers + WhatsApp only) -->
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="tel:+16472243823" class="inline-flex items-center rounded-xl bg-indigo-600 px-5 py-3 text-sm font-semibold hover:opacity-90">Call 647‑224‑3823</a>
+          <a href="tel:+16476195466" class="inline-flex items-center rounded-xl bg-zinc-800 px-5 py-3 text-sm font-semibold hover:bg-zinc-700">Call Office 647‑619‑5466</a>
+          <a href="https://wa.me/16472243823" class="inline-flex items-center rounded-xl bg-zinc-800 px-5 py-3 text-sm font-semibold hover:bg-zinc-700">WhatsApp 647‑224‑3823</a>
+        </div>
+
+        <!-- Booking form: Netlify-ready (email hidden), with mailto fallback that never displays the address on the page) -->
+        <form id="booking-form" name="booking" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-4">
+          <input type="hidden" name="form-name" value="booking">
+          <p class="hidden"><label>Don’t fill this out: <input name="bot-field"></label></p>
+
+          <input class="rounded-xl bg-zinc-900 px-4 py-3 outline-none focus:ring-2 focus:ring-indigo-600" type="text" name="Name" placeholder="Full name" required>
+          <input class="rounded-xl bg-zinc-900 px-4 py-3 outline-none focus:ring-2 focus:ring-indigo-600" type="email" name="Email" placeholder="Email address">
+          <input class="rounded-xl bg-zinc-900 px-4 py-3 outline-none focus:ring-2 focus:ring-indigo-600" type="tel" name="Phone" placeholder="Phone number" required>
+          <input class="rounded-xl bg-zinc-900 px-4 py-3 outline-none focus:ring-2 focus:ring-indigo-600" type="text" name="Pickup" placeholder="Pickup date & time">
+          <input class="rounded-xl bg-zinc-900 px-4 py-3 outline-none focus:ring-2 focus:ring-indigo-600 md:col-span-2" type="text" name="Itinerary" placeholder="Pickup location → stops → destination">
+          <textarea class="rounded-xl bg-zinc-900 px-4 py-3 outline-none focus:ring-2 focus:ring-indigo-600 md:col-span-2" name="Notes" rows="4" placeholder="Vehicle preference, passengers, special requests"></textarea>
+          <button class="md:col-span-2 inline-flex justify-center rounded-xl bg-indigo-600 px-5 py-3 text-sm font-semibold hover:opacity-90" type="submit">Send booking request</button>
+          <p id="form-status" class="md:col-span-2 text-sm text-zinc-400"></p>
+        </form>
+
+        <script>
+          // Hidden email (not displayed on page)
+          const _p = ['zainali0786','hotmail.com'];
+          const TARGET = `${_p[0]}@${_p[1]}`; // used only in JS fallback
+
+          const form = document.getElementById('booking-form');
+          const statusEl = document.getElementById('form-status');
+
+          form.addEventListener('submit', async (e) => {
+            // If hosted on Netlify, their platform will capture the POST.
+            // We still do a fetch for better UX (no page reload). If it fails, we fallback to mailto.
+            e.preventDefault();
+
+            const data = new FormData(form);
+            statusEl.textContent = 'Sending…';
+
+            try {
+              const resp = await fetch('/', { method: 'POST', body: data });
+              if (resp.ok) {
+                statusEl.textContent = 'Request sent. We will contact you shortly.';
+                form.reset();
+                return;
+              }
+              throw new Error('Network response not ok');
+            } catch (err) {
+              // Fallback: open mailto composed message without exposing the address in the UI
+              const entries = Array.from(data.entries()).map(([k,v]) => `${k}: ${v}`).join('%0A');
+              const subject = encodeURIComponent('GLIMO Booking Request');
+              const body = encodeURIComponent(entries);
+              window.location.href = `mailto:${TARGET}?subject=${subject}&body=${body}`;
+              statusEl.textContent = 'If your email app did not open, please call or WhatsApp us.';
+            }
+          });
+        </script>
+
+        <div class="mt-6 text-xs text-zinc-400">Owner: Gohar Syed • Cell 647‑224‑3823 • Office 647‑619‑5466</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-6 py-10 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="text-sm text-zinc-400">© GLIMO. All rights reserved.</div>
+      <div class="text-xs text-zinc-500">Licensed & insured • GTA coverage</div>
+    </div>
+  </footer>
+</body>
+</html>
